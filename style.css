@@ -1,0 +1,633 @@
+:root{
+    --orange-color:#DA722C;
+    --dark-blue-color:#023047;
+    --dark-color:#070917;
+    --light-color:#E8F7FB;
+    --light-blue-color:#6F7DFB;  
+}
+*,
+*::after,
+*::before{
+     
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: poppins, sans-serif;
+}
+
+.wrapper{
+    max-width: 1134px;
+    margin: 0 auto;
+    
+}
+
+.btn{
+    padding: 16px 32px;
+    border-radius: 24px;
+    color: #fff;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    position:relative;
+}
+
+.btn.dark{
+    background-color: var(--dark-blue-color);
+}
+
+.btn.light{
+    background-color: var(--orange-color);
+}
+
+.btn.light.enrol-icon::before{
+    content:url(images/enrol-icon.svg);
+    position: absolute;
+    top:50%;
+    left:32px;
+    transform: translateY(-50%);
+}
+
+.btn.enrol-icon{
+    padding-left: 60px;
+}
+
+header{
+    background:linear-gradient(180deg,#6F7DFB 0%,#26308c 100%);
+    height:100vh;
+    width:100%;
+    
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    width: 1134px;
+    top:36px;
+    z-index: 100;
+}
+.logo{
+    font-family: "raleway", sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    color:#fff;
+}
+
+nav ul{
+    display:flex;
+    align-items: center;
+    gap: 60px;
+    list-style: none;
+    margin: 0%;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "poppins", sans-serif;
+}
+
+.hero-section{
+    display: flex;
+    height:100vh;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 60px;
+    position: relative;
+}
+
+h1{
+   font-family: "raleway", sans-serif;
+    color:#fff;
+    font-weight: 900;
+    font-size: 50px;
+    line-height: 125%;
+    margin-bottom: 0;
+    
+}
+
+.hero{
+    font-family: "poppins", sans-serif;
+    color:#fff;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 200%;
+    margin-bottom: 30px; 
+    width:457px;  
+}
+.left{
+    flex: 1;
+}
+
+.right{
+    align-self: flex-end;
+
+}
+
+.right img{
+    height: 575px;
+    vertical-align: middle;
+}
+
+
+.achievement-card{
+    position: absolute;
+    min-width: 200px;
+}
+.achievement-card .content{
+    background-color: #fff;
+    border-radius: 24px;
+    padding: 8px 32px;
+    z-index: 10;
+    position: relative;
+}
+.achievement-card.students-enrolled{
+    left:47%;
+    top:270px;
+}
+.achievement-card.overall-rating{
+    left: 43%;
+    top: 470px;
+    
+}
+.achievement-card .content div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.achievement-card h3{
+   font-family: "poppins", sans-serif;
+   font-weight: bold;
+   font-size: 36px;
+   color: var(--dark-blue-color);
+   margin: 0;
+   text-align: center; 
+   width:100%; 
+}
+.achievement-card p{
+    font-family: "poppins", sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    color: var(--dark-blue-color);
+    margin-top: -8px;
+    margin-bottom: 8px; 
+}
+.achievement-card .bg{
+    position: absolute;
+    height: 100%;
+    width:100%;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #6F7DFB 0%, #3b448f 100%);
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+}
+section{
+    margin-top: 100px;
+}
+h2{
+    font-family: "raleway", sans-serif;
+    color: var(--dark-blue-color);
+    font-weight: 900;
+    font-size: 55px;
+    line-height: 120%;
+    margin:0;
+}
+h2.light{
+    color:#fff;
+}
+section p{
+    font-family: "poppins", sans-serif;
+    color:var(--dark-blue-color);   
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 200%;
+    margin:12px 0;
+}
+.testmonials-section{
+    display: flex;
+    gap:100px;
+    align-items: center;
+    background: linear-gradient(180deg, #E8F7FB 0%, #6F7DFB  100%);
+}
+.testmonials-section .mobile{
+    display: none;
+}
+.testmonials-section .card{
+    width: 442px;
+    background: #fff;
+    box-shadow: 0px 9px 36px rgba(0, 0, 0, 0.2);
+    border-radius:24px;
+    margin-bottom: 50px;
+    position: relative;
+}
+.testmonials-section .card::before {
+    content:"";
+    width:28px;
+    position: absolute;
+    height: 40px;
+    top:-40px;
+    left: 60px;
+    background: var(--dark-blue-color);
+    border-radius: 24px 24px 0 0;
+}
+.testmonials-section .card:last-child::before{
+    left:40px;
+    top:-50px;
+    border-radius: 0 0 24px 24px;
+    height:calc(100% + 90px);
+    z-index: -1;
+}
+.testmonials-section .card .content{
+    font-family: "raleway", sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 150%;
+    color:#fff;
+    border-radius: 24px;
+    padding: 24px 32px;
+    background-color: var(--light-blue-color);
+    
+}
+.testmonials-section .card:last-child .content{
+    background-color: var(--orange-color);
+}
+.testmonials-section .info{
+    font-family: "raleway", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 120%;
+    color: var(--dark-blue-color);
+    margin:0;
+    padding: 24px 32px;
+    background: #fff;
+    border-radius: 24px;
+    
+}
+.company{
+    font-family: "raleway", sans-serif;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 120%;
+    color: var(--dark-blue-color);
+}
+.testmonials-section .card img{
+    height:120px;
+    width:120px;
+    position: absolute;
+    right:32px;
+    bottom:20px;
+
+}
+.testmonials-section .card:last-child {
+    transform: translateX(20px);
+}
+.testmonials-section .features{
+    margin-bottom: 30px;
+}
+.testmonials-section .right{
+    margin-bottom: 100px;
+}
+.courses-section{
+    background: linear-gradient(180deg, #6F7DFB 0%, #26308c 100%);
+    padding: 70px 0;
+}
+.courses-section h2{
+    text-align: center;
+    margin-bottom: -30px;
+    margin-top: -30px;
+}
+ /* .course-cards .card{
+    display: flex;
+    gap: 73px;
+} */
+
+/* .courses-section .card{
+    background-color: #fff;
+    border-radius: 24px;
+    padding: 0px 32px;
+    margin:40px 0;
+} */
+/* .courses-section .card h3{
+    font-family: "raleway", sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    color: var(--dark-blue-color);
+
+}  */
+.courses-section .card .info{
+    display: flex;
+} 
+.course-cards {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+   
+}
+.courses-section .card {
+    background-color: #fff;
+    border-radius: 24px;
+    padding: 0 32px 32px;
+    display: flex;
+    flex-direction: column; 
+    margin-top: 50px; 
+    position: relative; 
+    
+   
+}
+
+.courses-section .card img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.courses-section .card .info {
+    display: flex;                
+    align-items: center;           
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.courses-section .card h3 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    color: var(--dark-blue-color);
+}
+
+.courses-section .card .duration {
+    color: var(--dark-blue-color);
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    line-height: 150%;
+    position: relative;
+    padding-left: 20px;
+}
+.courses-section .card .duration::before{
+    content: url('images/clock.svg');
+    position: absolute;
+    top:2px;
+    left:-6px;
+}
+.courses-section .card::after{
+    content: "";
+    height: 8px;
+    left: 32px;
+    right: 32px;
+    bottom: 0;
+    background: var(--dark-blue-color);
+    border-radius: 24px;
+    position: absolute;
+}
+.courses-section .wrapper{
+    position: relative;
+}
+.courses-section .wrapper .btn{
+    position: absolute;
+    right:0;
+   margin-top: 10px;
+   max-width: 100%;
+}
+.app-section{
+    text-align: center;
+}
+.app-section .app-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 24px;
+
+}
+.app-section .app-btn{
+    padding: 20px 31px;
+    background-color: #000000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap:14px;
+   min-width: 310px;
+}
+.app-section .app-btn span{
+    font-family: "poppins", sans-serif;
+    font-weight: normal;
+    font-size: 20px;
+    color:#fff;  
+}
+footer{
+    background-color: var(--dark-color);
+    color: #fff;
+    margin-top: 100px;
+    padding-left: 70px 0;
+}
+footer a{
+    text-decoration: none;
+    color: #fff;
+}
+footer h3{
+    color:var(--orange-color)
+}
+footer ul{
+    list-style: none;
+    padding-left: 20;
+}
+footer ul li{
+    margin: 16px 0;
+}
+footer .links-container{
+    display: grid;
+    grid-template-columns: 2fr 2fr 3fr;
+}
+footer .social{
+    margin-left: 40px;
+
+}
+footer .social a{
+    margin-right: 20px;
+}  
+footer form {
+    margin-left: 20px;
+    margin-top: 16px;
+    position: relative;
+}
+footer form input{
+    font-family: "poppins", sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 200%;
+    color: var(--dark-color);
+    border-radius: 8px;
+    margin-left: 20px;
+    padding: 8px 32px;
+    border:none;
+    width:100%;
+}
+footer form .submit{
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--dark-blue-color);
+    border-radius: 8px;
+    padding: 8px 32px;
+    border: 0;
+    font-family: "poppins", sans-serif;
+    color: #fff;
+    font-size: 16px;
+    font-weight: normal;
+    
+
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+
+  nav {
+    width: 100%;
+    left: 0;
+    right: 0;
+    padding: 0 24px;
+   
+  }
+
+  header {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .hero-section {
+    height: auto;
+    flex-direction: column;
+    padding: 140px 24px 40px;
+    text-align: center;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .right img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+  }
+
+  .achievement-card {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    margin: 16px auto;
+  }
+
+  .achievement-card .bg {
+    display: none;
+  }
+  .testmonials-section .right{
+    text-align: center;
+
+  }
+ 
+}
+
+@media (max-width: 768px) {
+
+  
+  .logo {
+    font-size: 28px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+
+  .hero {
+    width: 100%;
+  }
+
+  .testmonials-section {
+    flex-direction: column;
+    padding: 40px 0;
+  }
+
+  .testmonials-section .card {
+    width: 90%;
+    
+  }
+  .testmonials-section .left{
+    padding: 0 30px;
+  }
+  
+  
+  .testmonials-section .right{
+    text-align: center;
+    
+  }
+
+  .courses-section .wrapper .btn {
+    position: relative;
+    right: auto;
+    display: block;
+    margin: 40px auto 0;
+    width: fit-content;
+  }
+
+  .app-section .app-button {
+    flex-direction: column;
+  }
+
+  footer .links-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  footer form {
+    margin: 20px auto;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+
+  .right img {
+    width: 100%;
+  }
+  nav ul{
+    display: none;
+  }
+  .testmonials-section .right{
+    padding: 0 20px;
+  }
+  .courses-section{
+    padding: 0 20px;
+  }
+}
